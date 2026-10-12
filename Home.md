@@ -1,58 +1,46 @@
-# Security Policy
+# FabKeep
 
-Thank you for helping keep FabKeep and its users safe. If you believe you have found a security vulnerability in FabKeep, please report it privately as described below. **Please do not open a public issue, discussion or pull request for security problems.**
+**AI-powered maker file management for Windows.**
 
-## Supported versions
+FabKeep keeps your maker files organised — like a music library, but for models and projects. It finds the files in your folders, shows a preview of each one, lets you sort them into categories, and opens each file in its own program with one click.
 
-FabKeep is in open beta and updates itself automatically. Security fixes are made in the **latest release** only, so please check that the problem still exists in the newest version on the [Releases page](../../releases) before reporting.
+> **Open beta.** FabKeep is free and in open beta: almost everything works, but you may meet rough edges. Please report anything odd — see [Feedback and Security](Feedback-and-Security).
 
-| Version | Supported |
-| --- | --- |
-| Latest release | ✅ |
-| Older releases | ❌ (update to the latest release) |
+**[⬇ Download the latest version](https://github.com/hpmnt/FabKeep-releases/releases/latest)** · [Installing FabKeep](Installing-FabKeep) · [Getting started](Getting-Started)
 
-## How to report a vulnerability
+---
 
-Use either of these private channels:
+## What FabKeep does
 
-1. **GitHub (preferred):** open the **Security** tab of this repository and click **Report a vulnerability**. Only the maintainers can see the report.
-2. **Email:** write to **fabkeepai@gmail.com** with the subject line `Security: <short description>`.
+- **One library for all your maker files** — 3D prints (3MF, STL, G-code), CNC projects (VCarve, Aspire, Carveco, Carbide Create, toolpaths), LightBurn laser projects, Cricut cut files, CAD models (Fusion 360, FreeCAD, STEP, Blender) and vector art (SVG, DXF, EPS, AI). See [Supported files and programs](Supported-Files-and-Programs).
+- **Previews of everything** — the picture stored in the file, or one FabKeep draws itself, so you recognise a project at a glance.
+- **Live 3D preview** — turn, zoom and inspect models on your printer's build plate, with real filament colours and painted colours from Bambu Studio and OrcaSlicer projects, multi-plate projects plate by plate, and a large view on double-click. CNC toolpaths are shown carved into a block of wood.
+- **"Does it fit?"** — every model, job and drawing is checked against your 3D printers, CNC routers, lasers and Cricut machines.
+- **Categories, tags, notes and favourites** — sort files your way; search finds them by name, tag, note or category.
+- **Opens each file in the right program** — your slicer for prints, LightBurn for laser projects, Vectric for `.crv`, Cricut Design Space for cut files, and so on.
+- **Printers & machines** — your machines with their build volumes and work areas, the filaments you use, and maintenance reminders with a log.
+- **Optional AI features** (off until you switch them on):
+  - **AI sorting** suggests categories for your files — with an AI on your own PC (free and private) or a cloud AI. See [Optional AI features](Optional-AI-Features).
+  - **3D design** — describe a part in words and an AI builds it in Fusion 360 and saves an STL into your library.
+- **Updates itself** — new versions are found and installed automatically.
 
-Please include as much of the following as you can:
+## Your files are safe
 
-- the FabKeep version (shown in Settings › About & licenses) and your Windows version
-- what kind of problem it is (for example: running code from a crafted file, reading or leaking files or stored keys, a problem with the update process)
-- step-by-step instructions to reproduce it, and a sample file if one is needed (please zip it and say what it contains)
-- what an attacker could achieve, and anything you know about how to fix it
+FabKeep only **reads** your model files. It never renames, moves, changes or deletes them — removing a file or folder from FabKeep only removes it from the library. FabKeep has no server of its own and uploads nothing; the only time file information leaves your PC is if you choose a cloud AI for the optional AI features.
 
-Please do **not** include real passwords, API keys or other people's personal data in a report.
+## Pages
 
-## What happens next
+- [Installing FabKeep](Installing-FabKeep) — requirements, installing, updates, uninstalling
+- [Getting started](Getting-Started) — the first-run setup and the basics
+- [Supported files and programs](Supported-Files-and-Programs)
+- [Optional AI features](Optional-AI-Features)
+- [FAQ and troubleshooting](FAQ-and-Troubleshooting)
+- [Feedback and Security](Feedback-and-Security) — bug reports, ideas, the beta survey and reporting vulnerabilities
 
-- We aim to confirm that we received your report within **3 business days**.
-- We will investigate, keep you updated on our progress, and may ask you for more details.
-- Once a fix is ready, it is published as a new release. FabKeep installs it automatically for users who have automatic updates switched on.
-- With your permission, we will thank you by name in the release notes. If you would rather stay anonymous, just say so.
+## The full user guide is built in
 
-Please give us a reasonable amount of time to fix the problem before you share details publicly. We will agree on a disclosure date with you; normally that is no later than **90 days** after your report.
+Press **F1** anywhere in FabKeep, or click any **?** button, to open the illustrated user guide at the topic you're looking at.
 
-## Scope
+---
 
-**In scope:** the FabKeep desktop app and its installer and updater as published on this repository's Releases page.
-
-**Out of scope:**
-
-- Problems in other programs FabKeep opens files in (Bambu Studio, OrcaSlicer, LightBurn, Cricut Design Space, Fusion 360 …), or in AI services and servers you connect to (LM Studio, Ollama, Claude, ChatGPT). Please report those to their makers. If FabKeep itself uses them in an unsafe way, that **is** in scope.
-- Attacks that need someone who already controls your Windows account or has administrator access to the PC.
-- Social engineering, physical access, denial-of-service and spam.
-- Reports from automated scanners without a demonstrated, working problem.
-
-## Safe harbor
-
-We will not take legal action against anyone who acts in good faith under this policy, which means:
-
-- testing only on your own computer and your own files
-- not accessing, changing or deleting other people's data
-- reporting the problem privately and giving us time to fix it before going public
-
-FabKeep is free software and does not offer a paid bug bounty.
+FabKeep is free, closed-source software, provided under its End User License Agreement (shown during installation and in **Settings › About & licenses**).
