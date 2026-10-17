@@ -7,5 +7,6 @@
 - [Optional AI features](Optional-AI-Features)
 - [FAQ and troubleshooting](FAQ-and-Troubleshooting)
 - [Feedback and Security](Feedback-and-Security)
+- [Release history](Release-History)
 
 **[⬇ Download](https://github.com/hpmnt/FabKeep-releases/releases/latest)**

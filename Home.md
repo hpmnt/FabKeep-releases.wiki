@@ -43,6 +43,7 @@ FabKeep only **reads** your model files. It never renames, moves, changes or del
 - [Optional AI features](Optional-AI-Features)
 - [FAQ and troubleshooting](FAQ-and-Troubleshooting)
 - [Feedback and Security](Feedback-and-Security) — bug reports, ideas, the beta survey and reporting vulnerabilities
+- [Release history](Release-History) — everything that changed in each version
 
 ## The full user guide is built in
 
