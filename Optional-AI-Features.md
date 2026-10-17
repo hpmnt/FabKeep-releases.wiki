@@ -1,6 +1,6 @@
 # Optional AI features
 
-FabKeep works fully **without AI**. Both AI features are **off** until you switch them on — in the first-run setup or in **Settings › Optional features**. While they are off, nothing is sent to any AI.
+FabKeep works fully **without AI**. Both AI features are **off** until you switch them on — in the first-run setup or in **Settings › AI features**. While they are off, nothing is sent to any AI.
 
 ## AI sorting
 
@@ -8,13 +8,13 @@ FabKeep can ask an AI which of your categories a file belongs in. When none of t
 
 **Reviewing suggestions** — under **AI suggestions** in the sidebar. **Accept the sure ones** accepts, in one click, every suggestion the AI is at least 90 % (or 95 / 80 / 70 %) sure of; the rest you go through one by one.
 
-**New files, automatically** — with **Ask the AI about new files automatically** on (Settings › AI assistant), every new download or file you save into a watched folder is asked about a minute after it arrives, so the parts of one download are sorted together. On by default with an AI on your own PC, off for Claude and ChatGPT (each file costs a little).
+**New files, automatically** — with **Ask the AI about new files automatically** on (Settings › AI features), every new download or file you save into a watched folder is asked about a minute after it arrives, so the parts of one download are sorted together. On by default with an AI on your own PC, off for Claude and ChatGPT (each file costs a little).
 
 **It learns from you** — the AI sees a few examples from each of your categories and the corrections you made on similar files, so it follows the way *you* sort.
 
 For each file the AI looks at its file and folder name, the title and description stored in files downloaded from MakerWorld or Printables, the names of the files inside a zip download, its tags (and your notes, if you allow it), its preview picture, and your category list with a few example files from each — so it follows the way *you* sort.
 
-**Which AI?** (Settings › AI assistant)
+**Which AI?** (Settings › AI features)
 
 | Choice | Notes |
 | --- | --- |

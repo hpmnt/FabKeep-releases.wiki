@@ -6,7 +6,13 @@
 Yes. FabKeep is free, closed-source software, provided under its End User License Agreement.
 
 **Does FabKeep change, move or delete my files?**
-No. It only reads them. Removing a file or folder from FabKeep only removes it from the library.
+No. It only reads them. Removing a file or folder from FabKeep only removes it from the library. The one exception is the optional **Downloads inbox** (off until you switch it on), which moves new downloads from your Downloads folder into the library folder you choose.
+
+**Where do I see what changed in an update?**
+After an update, FabKeep shows **What's new** by itself. Click the version number at the bottom right of the window (or **Settings › General › What's new**) to read it again. The full history is on the [Release history](Release-History) page.
+
+**Can FabKeep keep track of what I sell and the filament I have?**
+Yes: **Workshop › Orders** and **Workshop › Materials**. See [Workshop](Workshop).
 
 **Does it upload anything?**
 No. FabKeep has no server of its own. Information only leaves your PC if you choose a cloud AI for the [optional AI features](Optional-AI-Features), when you send a bug report by email yourself, and when FabKeep checks GitHub for updates.
@@ -24,7 +30,7 @@ Yes — see [Costs and Selling](Costs-and-Selling). In the US, enter your ZIP co
 It keeps each file's designer and license, and shows whether commercial use is allowed. FabKeep finds it by itself where it can: in MakerWorld 3MF files, and in the notes that come with downloads, such as Thingiverse's LICENSE.txt / README.txt, Creative Commons notices and shop "personal use" licenses, whether next to the file or inside its zip. To look again, click **Find** under **Designer & license**, or **Find designers & licenses** in **Filters** for the whole library. Anything it can't find, you set under **Designer & license** in the details panel (or for many files at once); FabKeep never changes what you entered yourself. Always check the designer's own terms.
 
 **How do I move FabKeep to a new PC?**
-Use **Settings › Export & import (backup)** on the old PC and import the file on the new one. If your folders are in different places there, FabKeep asks where they are now.
+Use **Settings › Backup** on the old PC and import the file on the new one. If your folders are in different places there, FabKeep asks where they are now.
 
 ## Troubleshooting
 
@@ -53,7 +59,7 @@ A moved or renamed file counts as a new file. The built-in guide (F1 → *Moved,
 FabKeep keeps a backup of its library file. If the library was damaged (e.g. by a power cut), it uses the backup and tells you. Your model files are never affected.
 
 **AI sorting can't reach the local AI server**
-Make sure LM Studio (or Ollama) is running with its server started (LM Studio: *Developer* tab → *Start server*), and that the address in **Settings › AI assistant** matches, then click **Test**.
+Make sure LM Studio (or Ollama) is running with its server started (LM Studio: *Developer* tab → *Start server*), and that the address in **Settings › AI features** matches, then click **Test**.
 
 **FabKeep closed for an update and didn't come back**
 Restart your PC, then open FabKeep — it finishes the update. (Before version 0.1.68, the installer could wait for ever on PCs where Windows was slow to answer "is FabKeep still running?"; it now always continues.)
@@ -62,9 +68,18 @@ Restart your PC, then open FabKeep — it finishes the update. (Before version 0
 Files that haven't been measured yet are measured in the background as soon as you use the filter — the status bar shows *Measuring sizes for the filter… N left*, and the view fills in.
 
 **The sales tax for my area looks wrong**
-In **Settings › Selling & taxes**, check your ZIP code and, if your ZIP code covers more than one tax area, which one you picked. In states without free official rate files, the local rates are the ones you typed.
+In **Settings › Costs & selling**, check your ZIP code and, if your ZIP code covers more than one tax area, which one you picked. In states without free official rate files, the local rates are the ones you typed.
+
+**Details says my model has mesh problems**
+The model has holes, broken edges or flipped faces, which can slice wrong. In Bambu Studio or OrcaSlicer, right-click the model on the plate → **Fix model**; in PrusaSlicer, **Fix by Windows repair algorithm**. Many downloads with a few open edges still print fine.
+
+**FabKeep asks whether to report a crash**
+FabKeep crashed, or didn't close properly last time (e.g. it was ended in Task Manager or the PC lost power). **Report on GitHub** opens a filled-in bug form for you to check and submit; **Not now** forgets it. Turn the question off in **Settings › General**.
+
+**A download wasn't moved into my library**
+Check **Settings › Library › Downloads inbox**: it must be switched on, with a **Put them in** folder inside one of your library folders. Only files that arrive after you switched it on, and of the kinds that folder collects, are moved.
 
 **An update doesn't arrive**
-Make sure **Check for updates** is on in **Settings › Updates**, and click **Check now** — the message there says what's wrong if a check fails.
+Make sure **Check for updates** is on in **Settings › General**, and click **Check now** — the message there says what's wrong if a check fails.
 
 Still stuck? Report it — see [Feedback and Security](Feedback-and-Security). The built-in guide (**F1**) has more troubleshooting topics.

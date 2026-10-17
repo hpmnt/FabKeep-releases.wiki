@@ -1,6 +1,6 @@
 # Costs and Selling
 
-FabKeep works out what each print costs you and — if you sell what you make — what to charge on each place you sell, after that shop's fees and with sales tax handled. Set it up once (the setup walkthrough has a **Costs & selling** step, or **Settings › Selling & taxes**); every print in your library then uses it.
+FabKeep works out what each print costs you and — if you sell what you make — what to charge on each place you sell, after that shop's fees and with sales tax handled. Set it up once (the setup walkthrough has a **Costs & selling** step, or **Settings › Costs & selling**); every print in your library then uses it.
 
 ## What a print costs
 
@@ -37,6 +37,12 @@ Under each print's cost, **What to charge** shows a line for every place you sel
 - **Shipping** isn't included — charge it at checkout.
 
 **Example** — a print that costs $3.46, with 50 % profit: you need to keep $5.19. On Etsy charge **$6.25** (fees $1.06); at a craft fair charge **$5.49** plus sales tax.
+
+## Logging sales and making price lists
+
+- **Orders**: log what you actually sold (right-click the files → **Add to a new order…**). FabKeep takes off the channel's fees and your costs, shows your profit, and adds up the sales tax you owe for each period, ready for your sales-tax return. See [Workshop › Orders](Workshop#orders).
+- **Price list**: right-click models → **Make a price list…** for a printable PDF with the price to charge at a craft fair or in your shop. See [Workshop › Price list](Workshop#price-list).
+- **Real filament prices**: filament you keep under **Materials** is priced from what you paid. See [Workshop › Materials](Workshop#materials).
 
 ## Sales tax for your location
 

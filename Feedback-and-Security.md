@@ -11,6 +11,14 @@ Bugs are reported on the **[issue tracker](https://github.com/hpmnt/FabKeep-rele
 
 You need a free GitHub account to post. Issues are **public** — don't post private files, passwords or API keys. If you'd rather report a bug privately, use the emailed report below and switch it to **Bug**.
 
+## When FabKeep crashes
+
+If FabKeep crashes or closes unexpectedly, it offers next time to report it:
+- **Report on GitHub** opens the bug form with the version and technical details filled in. Your Windows user folder is replaced with `%USERPROFILE%` and e-mail addresses are removed. Add what you were doing just before, then submit it.
+- **What would be in the report** shows exactly what goes into the form.
+- FabKeep never sends anything by itself.
+- To stop the question, tick **Don't ask me about crashes again**, or untick it in **Settings › General**.
+
 ## Suggesting an idea, or telling us something is confusing
 
 1. In FabKeep, click **Beta feedback** at the bottom left of the window and choose **Suggest an idea or feature…** or **Something is confusing…** — FabKeep takes a picture of the window as it is at that moment. (Ideas can also be posted on the [issue tracker](https://github.com/hpmnt/FabKeep-releases/issues/new/choose).)

@@ -4,6 +4,35 @@ Releases from 0.1.53 on are published at [FabKeep-releases](https://github.com/h
 
 ---
 
+## October 17 — the workshop
+
+### 0.1.73
+- **Settings in tabs:** General, Programs, Library, Costs & selling, AI features, Backup and About, instead of one long page. F1 opens the help for the tab you're on.
+- **What's new:** after an update, FabKeep shows the release notes of every version since the one you had. Click the version number at the bottom right to read them any time.
+- **Orders** (Workshop › Orders):
+  - Log what you sold and where, from right-clicked files or as custom items.
+  - FabKeep works out each channel's fees, your cost to make, your profit, and the sales tax you owe.
+  - Totals per month, quarter or year, with a status for each order, and an Export to a spreadsheet (CSV).
+- **Materials** (Workshop › Materials):
+  - Filament spools, resin, sheets and vinyl, with what you paid.
+  - "I made this" takes what you used off what's on hand, and warns when you're running low.
+  - The print cost calculator uses your real price per kg.
+- **What worked:**
+  - "I made this" reads the settings a print was sliced with (printer, profiles, filament, layer height, temperatures, plate, infill, walls, supports) from sliced Bambu/Orca/QIDI projects and PrusaSlicer, Orca, Bambu or Cura G-code, and keeps them with the entry.
+  - Mark each attempt as turned out well or failed. The last good settings show as **What worked**.
+- **Price list:** right-click models → **Make a price list…** for a printable PDF with pictures, sizes and prices for a shop or a craft fair, rounded to .99 if you like.
+- **Workshop overview** (Workshop › Overview):
+  - What you made, machine time, filament used, sales and profit for any period.
+  - What needs doing: open orders, To make, maintenance due, materials running low.
+  - Activity by machine, recently made, and best sellers.
+- **Mesh check:**
+  - STL, 3MF, OBJ and PLY models are checked for holes, broken (non-manifold) edges and flipped faces when you open them.
+  - The result shows in Details. **Filters → Only models with mesh problems** checks the rest of your library.
+- **Downloads inbox** (Settings › Library): new model files and zips in your Downloads folder are moved into a library folder as soon as they finish downloading, with zips unpacked.
+- **Saved views:** keep a combination of view, filters, file type and search in the sidebar. Right-click a view to rename, update or remove it.
+- **Crash reports, opt-in:** after a crash, FabKeep offers to report it on GitHub, with the details filled in and personal details removed. Nothing is sent unless you submit the form.
+- Backups now include orders and materials.
+
 ## October 16 — taxes, setup and update fixes
 
 ### 0.1.72

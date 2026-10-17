@@ -2,7 +2,7 @@
 
 ## The setup walkthrough
 
-The first time you start FabKeep, a short setup walks you through the basics. Every step can be skipped, and everything can be changed later (**Settings › Run setup** opens it again).
+The first time you start FabKeep, a short setup walks you through the basics. Every step can be skipped, and everything can be changed later (**Settings › General › Run setup** opens it again).
 
 1. **Welcome** — light or dark appearance.
 2. **Your files** — add the folders where you keep models, projects and downloads, and choose which kinds of files each folder collects.
@@ -22,10 +22,26 @@ The first time you start FabKeep, a short setup walks you through the basics. Ev
 - **Organise.** Give files categories (drag them onto a category in the sidebar, or use the details panel), tags, notes and a favourite star. Mark which printer or machine a file is made on.
 - **Zip downloads.** Downloaded zips show what's inside and their model in 3D; **Extract here** unpacks one into a new folder next to it, never overwriting anything.
 - **To make and Made.** Put files you plan to make on the **To make** list (drag them onto it in the sidebar), and log what you made with **I made this…** — date, machine, material, a note and a photo.
-- **Filters.** The **Filters** button narrows any view down: fits a machine, size, when added, made or not, license, uncategorized.
-- **Costs and selling.** **Print cost** in the details panel works out what a print costs and what to charge where you sell — see [Costs and Selling](Costs-and-Selling).
+- **Filters and saved views.** The **Filters** button narrows any view down: fits a machine, size, when added, made or not, license, mesh problems, uncategorized. **Save view** keeps a search or a set of filters in the sidebar.
+- **Mesh check.** When you open a model, **Details** says whether its mesh is closed and ready to slice, or has holes or flipped faces.
+- **Downloads inbox.** Optionally, new downloads go straight into your library: **Settings › Library › Downloads inbox**.
+- **Costs and selling.** **Print cost** in the details panel works out what a print costs and what to charge where you sell. See [Costs and Selling](Costs-and-Selling).
+- **Workshop.** **Orders**, **Materials** and the **Overview** in the sidebar track what you sell, what's on the shelf and what needs doing. See [Workshop](Workshop).
 - **Duplicates.** **Duplicates** in the sidebar finds files you have more than once (FabKeep only shows them — it never deletes anything).
 - **Machines.** Under **Printers & machines**, keep your machines with their build volumes or work areas, filaments and maintenance tasks — FabKeep reminds you when maintenance is due. **Log maintenance** on a machine's card ticks a task off or logs any other work, without opening the machine.
+
+## Settings
+
+**Settings** (bottom of the sidebar) is organised in tabs:
+- **General**: appearance, updates and what's new, crash reports, and **Run setup**.
+- **Programs**: your slicers and maker programs.
+- **Library**: previews, the designer & license look-up and the Downloads inbox.
+- **Costs & selling**: your costs and where you sell.
+- **AI features**: the optional AI sorting and 3D design.
+- **Backup**: export, import and automatic backups.
+- **About**: version, license and open-source parts.
+
+FabKeep reopens the tab you used last, and **F1** opens the help for that tab.
 
 ## Keyboard shortcuts
 

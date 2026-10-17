@@ -22,10 +22,11 @@ The first time FabKeep starts, a short setup walks you through the basics — se
 
 FabKeep updates itself:
 
-- It checks for a new version **when it starts**, then **every hour while it's open** and when your PC wakes from sleep (you can change how often in **Settings › Updates**).
+- It checks for a new version **when it starts**, then **every hour while it's open** and when your PC wakes from sleep (you can change how often in **Settings › General**).
 - A new version downloads in the background. When it's ready, a window counts down **10 seconds**, then FabKeep saves your library, closes, installs the update without any installer screens, and **opens again by itself**.
 - Choose **Later** to keep working — the update then installs the next time you close FabKeep. While AI sorting or a 3D design is running, the countdown waits for it to finish.
-- **Check now** in **Settings › Updates** checks immediately.
+- **Check now** in **Settings › General** checks immediately.
+- After an update, **What's new** shows what changed since the version you had. Click the version number at the bottom right to see it again.
 
 ## Where FabKeep keeps its data
 
@@ -37,7 +38,7 @@ Your library (categories, tags, notes, machines, settings) and the preview pictu
 
 **Settings › Library** shows the exact folder. Your model files themselves stay where they are — FabKeep only refers to them.
 
-To move FabKeep to another PC, or to keep a backup, use **Settings › Export & import (backup)**. **Automatic backups** save one every day, week or month into a folder you choose — pick one in OneDrive or on another drive so it survives a broken PC. Passwords, API keys and printer access codes are never written to a backup.
+To move FabKeep to another PC, or to keep a backup, use **Settings › Backup**. **Automatic backups** save one every day, week or month into a folder you choose — pick one in OneDrive or on another drive so it survives a broken PC. Passwords, API keys and printer access codes are never written to a backup.
 
 ## Uninstalling
 

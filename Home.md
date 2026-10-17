@@ -19,20 +19,25 @@ FabKeep keeps your maker files organised — like a music library, but for model
 - **Categories, tags, notes and favourites** — sort files your way; search finds them by name, tag, note or category.
 - **Opens each file in the right program** — your slicer for prints, LightBurn for laser projects, Vectric for `.crv`, Cricut Design Space for cut files, and so on.
 - **Zip downloads** — see what is inside a zip, its model in 3D, and unpack it with one click (**Extract here**).
-- **Workshop log** — a **To make** list, and **I made this** with date, machine, material, a note and a photo.
+- **Workshop log**: a **To make** list, and **I made this** with date, machine, material, a note and a photo. FabKeep also keeps the settings a print was sliced with and shows **what worked** last time.
+- **Orders, materials and an overview**: log what you sold, with fees, costs, profit and the sales tax you owe; keep track of filament, sheets and vinyl on hand; and see what you made, sold and need to do at a glance. See [Workshop](Workshop).
+- **Price lists**: a printable PDF of your models with pictures, sizes and prices, for a shop or a craft fair.
 - **Print cost and selling prices** — filament, electricity, machine wear and failed prints, then the price to charge on Etsy, eBay, Amazon Handmade, your own site or at a craft fair, after their fees, with your local sales tax handled (kept up to date automatically where the official data is free). See [Costs and Selling](Costs-and-Selling).
 - **Designer & license** — who made a design and whether you may sell what you make from it (found by itself in MakerWorld files and the LICENSE / README notes that come with downloads).
-- **Duplicates and filters** — find files you have twice; filter by what fits a machine, size, made / not made, license.
+- **Mesh check**: models are checked for holes, broken edges and flipped faces before you slice them.
+- **Duplicates, filters and saved views**: find files you have twice; filter by what fits a machine, size, made / not made, license or mesh problems; keep a search or set of filters in the sidebar.
+- **Downloads inbox** (optional): new model files and zips in your Downloads folder go straight into your library, with zips unpacked.
 - **Automatic backups** — every day, week or month into a folder you choose (e.g. OneDrive).
 - **Printers & machines** — 3D printers (Bambu Lab, QIDI, Prusa, Creality …), CNC routers, lasers and Cricut machines, with their build volumes and work areas, the filaments you use, and maintenance reminders with a log.
 - **Optional AI features** (off until you switch them on):
   - **AI sorting** suggests categories for your files — with an AI on your own PC (free and private) or a cloud AI. See [Optional AI features](Optional-AI-Features).
   - **3D design** — describe a part in words and an AI builds it in Fusion 360 and saves an STL into your library.
-- **Updates itself** — new versions are found and installed automatically.
+- **Updates itself**: new versions are found and installed automatically, and FabKeep shows **what's new** afterwards.
+- **Crash reports, opt-in**: after a crash, FabKeep offers to open a filled-in bug report for you to submit. It never sends anything by itself.
 
 ## Your files are safe
 
-FabKeep only **reads** your model files. It never renames, moves, changes or deletes them — removing a file or folder from FabKeep only removes it from the library. FabKeep has no server of its own and uploads nothing; the only time file information leaves your PC is if you choose a cloud AI for the optional AI features.
+FabKeep only **reads** your model files. It never renames, changes or deletes them, and removing a file or folder from FabKeep only removes it from the library. The one exception is the optional **Downloads inbox**: when you switch it on, it moves new downloads from your Downloads folder into the library folder you choose. FabKeep has no server of its own and uploads nothing; the only time file information leaves your PC is if you choose a cloud AI for the optional AI features.
 
 ## Pages
 
@@ -40,6 +45,7 @@ FabKeep only **reads** your model files. It never renames, moves, changes or del
 - [Getting started](Getting-Started) — the first-run setup and the basics
 - [Supported files and programs](Supported-Files-and-Programs)
 - [Costs and Selling](Costs-and-Selling) — print cost, what to charge, sales tax and shop fees
+- [Workshop](Workshop) — orders, materials, the overview, what worked and price lists
 - [Optional AI features](Optional-AI-Features)
 - [FAQ and troubleshooting](FAQ-and-Troubleshooting)
 - [Feedback and Security](Feedback-and-Security) — bug reports, ideas, the beta survey and reporting vulnerabilities
@@ -51,4 +57,4 @@ Press **F1** anywhere in FabKeep, or click any **?** button, to open the illustr
 
 ---
 
-FabKeep is free, closed-source software, provided under its End User License Agreement (shown during installation and in **Settings › About & licenses**).
+FabKeep is free, closed-source software, provided under its End User License Agreement (shown during installation and in **Settings › About**).

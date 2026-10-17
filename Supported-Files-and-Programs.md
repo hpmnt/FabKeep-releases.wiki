@@ -28,6 +28,12 @@ Files of other types — or whose program isn't installed — open in whatever W
 
 Design Space can't open a file handed to it by another program; everything goes in through its **Upload** button. When you choose **Open in Cricut Design Space**, FabKeep starts Design Space and shows the file in a small window — drag it from there onto Design Space's Upload page (or use **Show in folder** and Design Space's **Browse** button). Design Space accepts SVG, DXF, PNG, JPG, BMP and GIF.
 
+## Mesh check
+
+When you open an STL, 3MF, OBJ or PLY model, FabKeep checks its mesh: a closed, watertight surface is ready to slice. Holes (open edges), broken (non-manifold) edges and flipped faces are reported under **Details**, with tips on fixing them in your slicer.
+- **Not flagged:** surfaces that only touch along an edge, and empty triangles, are mentioned but not counted as problems, because slicers handle them.
+- **Checking everything:** **Filters › Only models with mesh problems** checks the rest of your library in the background.
+
 ## Machines
 
 Under **Printers & machines** you can add:
