@@ -6,6 +6,16 @@ Releases from 0.1.53 on are published at [FabKeep-releases](https://github.com/h
 
 ## October 17 — the workshop
 
+### 0.1.75
+- **Sales tax in the print cost:**
+  - Where you collect sales tax yourself (craft fairs, cash, your own site), the print cost now shows it and your **profit after sales tax**.
+  - **What to charge** shows the same, and so do **Orders**.
+- **New choice** (Settings › Costs & selling): sales tax where you collect it yourself
+  - **comes out of my price**: the default; you charge the price shown, and the tax is paid from it;
+  - **is in my price tags**: the tag is raised so you keep your profit;
+  - **is added on top**: the buyer pays it.
+- **Card fees:** these are no longer counted on sales tax that the buyer doesn't pay.
+
 ### 0.1.74
 - **Copyright notice:** "© 2026 FabKeep. All rights reserved." on the start-up screen, in the status bar, in Settings › About and at the end of the help guide (the same notice as in the license agreement).
 - **Fix:** the Materials page said "1 sheets" for a single-sheet pack.

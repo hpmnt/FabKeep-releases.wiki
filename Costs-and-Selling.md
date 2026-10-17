@@ -32,11 +32,16 @@ Under each print's cost, **What to charge** shows a line for every place you sel
 | **Cash** | none | you collect it |
 
 - **Marketplaces** (Etsy, eBay, Amazon) collect sales tax from the buyer — at the buyer's rate — and pay it to the state for you, so it never counts as your cost.
-- **In person and on your own site** you collect the tax and pay it in; it's added on top of your price. If your price tags already include tax, tick **My price tags at in-person sales include sales tax**.
+- **In person and on your own site** you pay the sales tax to the state yourself. In **Settings › Costs & selling**, choose how:
+  - **Comes out of my price** (the default): you charge the price shown and don't add tax, so the tax is paid out of your money. The print cost shows the tax and your **profit after sales tax**.
+  - **Is in my price tags**: the tag is raised so the tax fits inside it and you still keep your profit.
+  - **Is added on top**: the buyer pays the tax at checkout.
 - Optional: put a share of each profit aside for **income tax** (e.g. 25–30 % for federal and state income tax and self-employment tax); *You keep* is then after that.
 - **Shipping** isn't included — charge it at checkout.
 
-**Example** — a print that costs $3.46, with 50 % profit: you need to keep $5.19. On Etsy charge **$6.25** (fees $1.06); at a craft fair charge **$5.49** plus sales tax.
+**Example**: a print costs $3.46, and you want 50 % profit, so you need to keep $5.19.
+- **On Etsy**, charge **$6.25**. The fees are $1.06, and Etsy collects the sales tax.
+- **At a craft fair**, charge about **$5.48**. With the default choice, the 8.95 % sales tax (about $0.49) is paid out of that price, which lowers your profit. The print cost shows exactly how much.
 
 ## Logging sales and making price lists
 
