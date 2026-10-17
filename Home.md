@@ -21,7 +21,7 @@ FabKeep keeps your maker files organised — like a music library, but for model
 - **Zip downloads** — see what is inside a zip, its model in 3D, and unpack it with one click (**Extract here**).
 - **Workshop log** — a **To make** list, and **I made this** with date, machine, material, a note and a photo.
 - **Print cost and selling prices** — filament, electricity, machine wear and failed prints, then the price to charge on Etsy, eBay, Amazon Handmade, your own site or at a craft fair, after their fees, with your local sales tax handled (kept up to date automatically where the official data is free). See [Costs and Selling](Costs-and-Selling).
-- **Designer & license** — who made a design and whether you may sell what you make from it (read from MakerWorld files).
+- **Designer & license** — who made a design and whether you may sell what you make from it (found by itself in MakerWorld files and the LICENSE / README notes that come with downloads).
 - **Duplicates and filters** — find files you have twice; filter by what fits a machine, size, made / not made, license.
 - **Automatic backups** — every day, week or month into a folder you choose (e.g. OneDrive).
 - **Printers & machines** — 3D printers (Bambu Lab, QIDI, Prusa, Creality …), CNC routers, lasers and Cricut machines, with their build volumes and work areas, the filaments you use, and maintenance reminders with a log.

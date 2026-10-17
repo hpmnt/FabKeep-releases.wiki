@@ -6,6 +6,17 @@ Releases from 0.1.53 on are published at [FabKeep-releases](https://github.com/h
 
 ## October 16 — taxes, setup and update fixes
 
+### 0.1.72
+- **Designer & license found for you:**
+  - **What FabKeep reads:** the notes that come with downloads, both next to a file and inside zips. That covers Thingiverse's `LICENSE.txt`, `README.txt` and attribution cards, Creative Commons statements, shop "personal use" licenses, and `.url` shortcuts.
+  - **When:** in the background as files arrive.
+  - **On demand:** **Find** for one file, **Find designer & license** for a selection, or **Find designers & licenses** for the whole library (Filters, or Settings › Library).
+  - **What's never changed:** your own entries.
+- **License names:**
+  - Thingiverse's codes (e.g. *cc-nc-sa*) become full names (*CC BY-NC-SA*).
+  - A folder or zip holding several licenses shows *Several: …* and counts the strictest one.
+  - MakerWorld Exclusive License counts as personal use.
+
 ### 0.1.71
 - **Fix:** the update check could pick up a GitHub tag that had no release behind it and then fail every time with *"The newest release on GitHub has no latest.yml"*. FabKeep now always takes the release GitHub marks as **Latest**.
 

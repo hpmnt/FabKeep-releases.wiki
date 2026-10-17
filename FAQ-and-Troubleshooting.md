@@ -21,7 +21,7 @@ Not at the moment — FabKeep is for Windows 10 and 11 (64-bit).
 Yes — see [Costs and Selling](Costs-and-Selling). In the US, enter your ZIP code once: in the states that publish free official rate files (Oklahoma, Kansas, Ohio, Washington …) the state, county and city rates are filled in and kept up to date automatically; in other states you add the local rates yourself.
 
 **Can FabKeep tell me whether I may sell prints of a model?**
-It keeps each file's designer and license, and shows whether commercial use is allowed. MakerWorld 3MF files carry this and FabKeep reads it by itself; for other files, set it under **Designer & license** in the details panel (or for many files at once). Always check the designer's own terms.
+It keeps each file's designer and license, and shows whether commercial use is allowed. FabKeep finds it by itself where it can: in MakerWorld 3MF files, and in the notes that come with downloads, such as Thingiverse's LICENSE.txt / README.txt, Creative Commons notices and shop "personal use" licenses, whether next to the file or inside its zip. To look again, click **Find** under **Designer & license**, or **Find designers & licenses** in **Filters** for the whole library. Anything it can't find, you set under **Designer & license** in the details panel (or for many files at once); FabKeep never changes what you entered yourself. Always check the designer's own terms.
 
 **How do I move FabKeep to a new PC?**
 Use **Settings › Export & import (backup)** on the old PC and import the file on the new one. If your folders are in different places there, FabKeep asks where they are now.
