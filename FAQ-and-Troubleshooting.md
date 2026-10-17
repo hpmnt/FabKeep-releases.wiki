@@ -17,6 +17,12 @@ No. Everything except updates and cloud AI works offline, and the AI features ar
 **Is there a Mac or Linux version?**
 Not at the moment — FabKeep is for Windows 10 and 11 (64-bit).
 
+**Does FabKeep work out sales tax and Etsy fees?**
+Yes — see [Costs and Selling](Costs-and-Selling). In the US, enter your ZIP code once: in the states that publish free official rate files (Oklahoma, Kansas, Ohio, Washington …) the state, county and city rates are filled in and kept up to date automatically; in other states you add the local rates yourself.
+
+**Can FabKeep tell me whether I may sell prints of a model?**
+It keeps each file's designer and license, and shows whether commercial use is allowed. MakerWorld 3MF files carry this and FabKeep reads it by itself; for other files, set it under **Designer & license** in the details panel (or for many files at once). Always check the designer's own terms.
+
 **How do I move FabKeep to a new PC?**
 Use **Settings › Export & import (backup)** on the old PC and import the file on the new one. If your folders are in different places there, FabKeep asks where they are now.
 
@@ -48,6 +54,15 @@ FabKeep keeps a backup of its library file. If the library was damaged (e.g. by 
 
 **AI sorting can't reach the local AI server**
 Make sure LM Studio (or Ollama) is running with its server started (LM Studio: *Developer* tab → *Start server*), and that the address in **Settings › AI assistant** matches, then click **Test**.
+
+**FabKeep closed for an update and didn't come back**
+Restart your PC, then open FabKeep — it finishes the update. (Before version 0.1.68, the installer could wait for ever on PCs where Windows was slow to answer "is FabKeep still running?"; it now always continues.)
+
+**A size or "Fits" filter shows fewer files than expected**
+Files that haven't been measured yet are measured in the background as soon as you use the filter — the status bar shows *Measuring sizes for the filter… N left*, and the view fills in.
+
+**The sales tax for my area looks wrong**
+In **Settings › Selling & taxes**, check your ZIP code and, if your ZIP code covers more than one tax area, which one you picked. In states without free official rate files, the local rates are the ones you typed.
 
 **An update doesn't arrive**
 Make sure **Check for updates** is on in **Settings › Updates**, and click **Check now** — the message there says what's wrong if a check fails.

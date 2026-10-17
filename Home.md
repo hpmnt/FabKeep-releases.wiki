@@ -18,7 +18,13 @@ FabKeep keeps your maker files organised — like a music library, but for model
 - **"Does it fit?"** — every model, job and drawing is checked against your 3D printers, CNC routers, lasers and Cricut machines.
 - **Categories, tags, notes and favourites** — sort files your way; search finds them by name, tag, note or category.
 - **Opens each file in the right program** — your slicer for prints, LightBurn for laser projects, Vectric for `.crv`, Cricut Design Space for cut files, and so on.
-- **Printers & machines** — your machines with their build volumes and work areas, the filaments you use, and maintenance reminders with a log.
+- **Zip downloads** — see what is inside a zip, its model in 3D, and unpack it with one click (**Extract here**).
+- **Workshop log** — a **To make** list, and **I made this** with date, machine, material, a note and a photo.
+- **Print cost and selling prices** — filament, electricity, machine wear and failed prints, then the price to charge on Etsy, eBay, Amazon Handmade, your own site or at a craft fair, after their fees, with your local sales tax handled (kept up to date automatically where the official data is free). See [Costs and Selling](Costs-and-Selling).
+- **Designer & license** — who made a design and whether you may sell what you make from it (read from MakerWorld files).
+- **Duplicates and filters** — find files you have twice; filter by what fits a machine, size, made / not made, license.
+- **Automatic backups** — every day, week or month into a folder you choose (e.g. OneDrive).
+- **Printers & machines** — 3D printers (Bambu Lab, QIDI, Prusa, Creality …), CNC routers, lasers and Cricut machines, with their build volumes and work areas, the filaments you use, and maintenance reminders with a log.
 - **Optional AI features** (off until you switch them on):
   - **AI sorting** suggests categories for your files — with an AI on your own PC (free and private) or a cloud AI. See [Optional AI features](Optional-AI-Features).
   - **3D design** — describe a part in words and an AI builds it in Fusion 360 and saves an STL into your library.
@@ -33,6 +39,7 @@ FabKeep only **reads** your model files. It never renames, moves, changes or del
 - [Installing FabKeep](Installing-FabKeep) — requirements, installing, updates, uninstalling
 - [Getting started](Getting-Started) — the first-run setup and the basics
 - [Supported files and programs](Supported-Files-and-Programs)
+- [Costs and Selling](Costs-and-Selling) — print cost, what to charge, sales tax and shop fees
 - [Optional AI features](Optional-AI-Features)
 - [FAQ and troubleshooting](FAQ-and-Troubleshooting)
 - [Feedback and Security](Feedback-and-Security) — bug reports, ideas, the beta survey and reporting vulnerabilities

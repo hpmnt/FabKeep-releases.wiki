@@ -3,6 +3,7 @@
 - [Installing FabKeep](Installing-FabKeep)
 - [Getting started](Getting-Started)
 - [Supported files and programs](Supported-Files-and-Programs)
+- [Costs and Selling](Costs-and-Selling)
 - [Optional AI features](Optional-AI-Features)
 - [FAQ and troubleshooting](FAQ-and-Troubleshooting)
 - [Feedback and Security](Feedback-and-Security)

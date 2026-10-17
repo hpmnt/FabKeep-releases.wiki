@@ -37,7 +37,7 @@ Your library (categories, tags, notes, machines, settings) and the preview pictu
 
 **Settings › Library** shows the exact folder. Your model files themselves stay where they are — FabKeep only refers to them.
 
-To move FabKeep to another PC, or to keep a backup, use **Settings › Export & import (backup)**. Passwords, API keys and printer access codes are never written to a backup.
+To move FabKeep to another PC, or to keep a backup, use **Settings › Export & import (backup)**. **Automatic backups** save one every day, week or month into a folder you choose — pick one in OneDrive or on another drive so it survives a broken PC. Passwords, API keys and printer access codes are never written to a backup.
 
 ## Uninstalling
 
