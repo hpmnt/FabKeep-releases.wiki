@@ -1,7 +1,8 @@
 # Feature sheet
 
-Everything FabKeep does, on one page. Click the picture to open it at full size, or [download it](https://raw.githubusercontent.com/wiki/hpmnt/FabKeep-releases/images/FabKeep-features.png) to print or share it.
+Everything FabKeep does, on one page. 
+(https://raw.githubusercontent.com/wiki/hpmnt/FabKeep-releases/images/FabKeep-features.png) to print or share it.
 
 [![FabKeep feature sheet](images/FabKeep-features.png)](https://raw.githubusercontent.com/wiki/hpmnt/FabKeep-releases/images/FabKeep-features.png)
 
-The sheet is updated with every new version. See [Release history](Release-History) for what changed most recently.
+See [Release history](Release-History) for what changed most recently.
