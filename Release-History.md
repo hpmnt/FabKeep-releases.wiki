@@ -6,6 +6,11 @@ Releases from 0.1.53 on are published at [FabKeep-releases](https://github.com/h
 
 ## October 17 — the workshop
 
+### 0.1.74
+- **Copyright notice:** "© 2026 FabKeep. All rights reserved." on the start-up screen, in the status bar, in Settings › About and at the end of the help guide (the same notice as in the license agreement).
+- **Fix:** the Materials page said "1 sheets" for a single-sheet pack.
+- **Help guide:** the Workshop overview, Orders and Materials sections have pictures; screenshots refreshed.
+
 ### 0.1.73
 - **Settings in tabs:** General, Programs, Library, Costs & selling, AI features, Backup and About, instead of one long page. F1 opens the help for the tab you're on.
 - **What's new:** after an update, FabKeep shows the release notes of every version since the one you had. Click the version number at the bottom right to read them any time.

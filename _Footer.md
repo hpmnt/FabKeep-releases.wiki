@@ -1,0 +1,1 @@
+© 2026 FabKeep. All rights reserved. FabKeep is free software provided under its End User License Agreement. · [Download](https://github.com/hpmnt/FabKeep-releases/releases/latest) · [Report a bug](https://github.com/hpmnt/FabKeep-releases/issues)
