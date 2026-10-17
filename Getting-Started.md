@@ -18,7 +18,7 @@ The first time you start FabKeep, a short setup walks you through the basics. Ev
 - **Folders.** FabKeep watches the folders you add: anything you save or download into them shows up a few seconds later, with a preview. Add more folders with **+** next to *Folders* in the sidebar.
 - **Browse and find.** Switch between a grid and a list, choose the tile size, sort by name, date or size, and filter by kind of file (Print, CNC, Laser …). The search box (**Ctrl + F**) finds files by name, tag, note or category.
 - **Preview.** Select a file to see it in the details panel on the right — in 3D on your printer's build plate, or as a flat drawing. **Double-click the preview** for a large view.
-- **Open.** **Double-click** a file (or press **Enter**) to open it in its program. The arrow next to **Open** — or a right-click — offers the other programs that can open it.
+- **Open.** **Double-click** a file (or press **Enter**) to open it in its program. The arrow next to **Open** — or a right-click — offers the other programs that can open it. Or **drag** files from FabKeep straight onto your slicer's window to add them to the project that's open there.
 - **Organise.** Give files categories (drag them onto a category in the sidebar, or use the details panel), tags, notes and a favourite star. Mark which printer or machine a file is made on.
 - **Zip downloads.** Downloaded zips show what's inside and their model in 3D; **Extract here** unpacks one into a new folder next to it, never overwriting anything.
 - **To make and Made.** Put files you plan to make on the **To make** list (drag them onto it in the sidebar), and log what you made with **I made this…** — date, machine, material, a note and a photo.

@@ -6,6 +6,11 @@ Releases from 0.1.53 on are published at [FabKeep-releases](https://github.com/h
 
 ## October 17 — the workshop
 
+### 0.1.77
+- **Drag files into your slicer:** drag files, one or a whole selection, from FabKeep's grid or list onto Bambu Studio, OrcaSlicer, PrusaSlicer or Cura to add them to the project that's open there.
+  - It works with any program that takes dropped files, such as LightBurn or Explorer.
+  - Dropping on a category, Favorites or To make inside FabKeep works as before.
+
 ### 0.1.76
 - **Your time in the print cost:** set your rate per hour and your hands-on minutes per print (slicing, starting it, cleanup, packing) in Settings › Costs & selling and in the setup.
   - The print cost adds a **Your time** line.

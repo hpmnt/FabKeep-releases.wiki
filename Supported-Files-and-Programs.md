@@ -24,6 +24,8 @@ FabKeep finds these automatically (also when installed on another drive). If one
 
 Files of other types — or whose program isn't installed — open in whatever Windows uses for them.
 
+**Drag and drop:** drag files, one or a whole selection, from FabKeep onto any of these programs, for example onto Bambu Studio to add them to the plate. It works the same as dragging from Explorer.
+
 ### Cricut Design Space
 
 Design Space can't open a file handed to it by another program; everything goes in through its **Upload** button. When you choose **Open in Cricut Design Space**, FabKeep starts Design Space and shows the file in a small window — drag it from there onto Design Space's Upload page (or use **Show in folder** and Design Space's **Browse** button). Design Space accepts SVG, DXF, PNG, JPG, BMP and GIF.
