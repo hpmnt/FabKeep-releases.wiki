@@ -12,7 +12,7 @@ FabKeep can ask an AI which of your categories a file belongs in. When none of t
 
 **It learns from you** — the AI sees a few examples from each of your categories and the corrections you made on similar files, so it follows the way *you* sort.
 
-For each file the AI looks at its file and folder name, the title and description stored in files downloaded from MakerWorld or Printables, the names of the files inside a zip download, its tags (and your notes, if you allow it), its preview picture, and your category list with a few example files from each — so it follows the way *you* sort.
+**What it looks at** — each file's name and folder, the title and description stored in files downloaded from MakerWorld or Printables, the names of the files inside a zip download, its tags (and your notes, if you allow it), its preview picture, and your category list.
 
 **Which AI?** (Settings › AI features)
 

@@ -15,6 +15,8 @@ The **Workshop** section in FabKeep's sidebar is for the business side of making
 
 The sidebar shows how many things need doing.
 
+![The Workshop overview](images/workshop-overview.png)
+
 ## Orders
 
 Log each sale: an Etsy order, a table of keychains at a craft fair, a gift a friend paid the filament for. FabKeep works out the channel's fees, what the items cost you to make, your **profit**, and the **sales tax you owe**.
@@ -30,6 +32,10 @@ Log each sale: an Etsy order, a table of keychains at a craft fair, a gift a fri
   - The cards add up the orders shown: sales, fees, costs, profit, and the **sales tax you owe**, which is the total to report when you file.
   - Change an order's status right in the list: To make → Made → Shipped → Done, or Cancelled. Cancelled orders don't count.
   - **Export** saves the orders shown as a spreadsheet (CSV) for Excel or Google Sheets.
+
+![The Orders page](images/orders-page.png)
+
+![An order from a craft fair, with its fees, cost to make, profit and the sales tax owed](images/order-dialog.png)
 
 Fees are estimates from each channel's published fees, and fixed fees count once per order. Your shop's own statements have the final word.
 
@@ -48,6 +54,8 @@ Keep track of filament spools, resin, sheets of plywood or acrylic, and rolls of
 - **Running low:** materials at or below their warning level go to the top of the list, and they show on the Overview.
 - **Print cost:** a filament in your materials is offered in the print cost calculator, priced per kg from what you paid.
 - **Export** saves the list as a spreadsheet, e.g. as a shopping list.
+
+![The Materials page](images/materials-page.png)
 
 ## What worked
 

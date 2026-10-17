@@ -43,6 +43,8 @@ The first time you start FabKeep, a short setup walks you through the basics. Ev
 
 FabKeep reopens the tab you used last, and **F1** opens the help for that tab.
 
+![Settings, with its tabs down the left side](images/settings.png)
+
 ## Keyboard shortcuts
 
 | Keys | What it does |

@@ -5,6 +5,9 @@
 **Is FabKeep free?**
 Yes. FabKeep is free, closed-source software, provided under its End User License Agreement.
 
+**Can I share FabKeep with friends?**
+Yes. Share the link to the [latest release](https://github.com/hpmnt/FabKeep-releases/releases/latest), or the original installer. FabKeep is © 2026 FabKeep, all rights reserved: its license agreement doesn't allow selling it or passing on changed copies. The full agreement is shown when you install, and in **Settings › About**.
+
 **Does FabKeep change, move or delete my files?**
 No. It only reads them. Removing a file or folder from FabKeep only removes it from the library. The one exception is the optional **Downloads inbox** (off until you switch it on), which moves new downloads from your Downloads folder into the library folder you choose.
 

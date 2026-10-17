@@ -10,6 +10,8 @@ FabKeep keeps your maker files organised — like a music library, but for model
 
 ---
 
+![FabKeep's main window: the library, the sidebar and a model in 3D](images/overview.png)
+
 ## What FabKeep does
 
 - **One library for all your maker files** — 3D prints (3MF, STL, G-code), CNC projects (VCarve, Aspire, Carveco, Carbide Create, toolpaths), LightBurn laser projects, Cricut cut files, CAD models (Fusion 360, FreeCAD, STEP, Blender) and vector art (SVG, DXF, EPS, AI). See [Supported files and programs](Supported-Files-and-Programs).

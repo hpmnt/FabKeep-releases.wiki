@@ -30,7 +30,7 @@ FabKeep updates itself:
 
 ## Where FabKeep keeps its data
 
-Your library (categories, tags, notes, machines, settings) and the preview pictures are kept in:
+Your library (categories, tags, notes, what you made, machines, orders, materials and settings) and the preview pictures are kept in:
 
 ```
 %APPDATA%\FabKeep
@@ -38,7 +38,7 @@ Your library (categories, tags, notes, machines, settings) and the preview pictu
 
 **Settings › Library** shows the exact folder. Your model files themselves stay where they are — FabKeep only refers to them.
 
-To move FabKeep to another PC, or to keep a backup, use **Settings › Backup**. **Automatic backups** save one every day, week or month into a folder you choose — pick one in OneDrive or on another drive so it survives a broken PC. Passwords, API keys and printer access codes are never written to a backup.
+To move FabKeep to another PC, or to keep a backup, use **Settings › Backup**. **Automatic backups** save one every day, week or month into a folder you choose — pick one in OneDrive or on another drive so it survives a broken PC. A backup holds your settings, categories, machines, folders, the data of every file (categories, tags, notes, what you made, print costs, designers and licenses), your orders and materials, and optionally the preview pictures. Passwords, API keys and printer access codes are never written to a backup.
 
 ## Uninstalling
 
