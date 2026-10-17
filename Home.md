@@ -6,7 +6,7 @@ FabKeep keeps your maker files organised — like a music library, but for model
 
 > **Open beta.** FabKeep is free and in open beta: almost everything works, but you may meet rough edges. Please report anything odd — see [Feedback and Security](Feedback-and-Security).
 
-**[⬇ Download the latest version](https://github.com/hpmnt/FabKeep-releases/releases/latest)** · [Installing FabKeep](Installing-FabKeep) · [Getting started](Getting-Started)
+**[⬇ Download the latest version](https://github.com/hpmnt/FabKeep-releases/releases/latest)** · [Installing FabKeep](Installing-FabKeep) · [Getting started](Getting-Started) · [Feature sheet](Feature-Sheet)
 
 ---
 
@@ -41,6 +41,7 @@ FabKeep only **reads** your model files. It never renames, changes or deletes th
 
 ## Pages
 
+- [Feature sheet](Feature-Sheet) — every feature on one page, to print or share
 - [Installing FabKeep](Installing-FabKeep) — requirements, installing, updates, uninstalling
 - [Getting started](Getting-Started) — the first-run setup and the basics
 - [Supported files and programs](Supported-Files-and-Programs)

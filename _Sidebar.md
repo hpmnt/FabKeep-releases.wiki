@@ -1,5 +1,6 @@
 **[FabKeep](Home)**
 
+- [Feature sheet](Feature-Sheet)
 - [Installing FabKeep](Installing-FabKeep)
 - [Getting started](Getting-Started)
 - [Supported files and programs](Supported-Files-and-Programs)
