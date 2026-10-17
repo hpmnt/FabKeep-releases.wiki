@@ -12,8 +12,11 @@ Select a 3D-print file and click **Calculate** under **Print cost** in the detai
 | **Electricity** | print time × the printer's power while printing × your price per kWh |
 | **Machine wear** | the printer's price ÷ its lifetime in print hours (a $1,200 printer that lasts 6,000 hours costs $0.20 per hour) |
 | **Failed prints** | with a 10 % failure rate, on average 1.11 tries are needed for one good print — every print carries a share of the failed ones |
+| **Your time** | the minutes you spend on the print yourself (slicing, starting it, cleanup, packing) × your rate per hour. Only hands-on time counts, not the hours the printer runs by itself: 15 minutes at $22.50/h adds $5.63 |
 
 **Print time and weight** fill in by themselves from sliced files: printer G-code and sliced Bambu Studio / OrcaSlicer projects (`.gcode.3mf`, or a project saved after slicing). For other files, slice them and copy the time and weight from your slicer.
+
+**Your time**: set your rate per hour and your usual hands-on minutes per print in **Settings › Costs & selling**, and change the minutes for one file in its print cost. Most makers selling handmade items count $15–25 an hour.
 
 **Your printers' numbers** — power while printing (most printers average 100–150 W), what you paid and how many print hours you expect — are kept with each printer (its **Edit** dialog, **Running costs**).
 

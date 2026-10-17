@@ -6,6 +6,13 @@ Releases from 0.1.53 on are published at [FabKeep-releases](https://github.com/h
 
 ## October 17 — the workshop
 
+### 0.1.76
+- **Your time in the print cost:** set your rate per hour and your hands-on minutes per print (slicing, starting it, cleanup, packing) in Settings › Costs & selling and in the setup.
+  - The print cost adds a **Your time** line.
+  - Only the minutes you spend count, not the hours the printer runs by itself.
+  - You can change the minutes for each file; they're saved with it.
+- Selling prices, price lists and new orders include your time through the print cost.
+
 ### 0.1.75
 - **Sales tax in the print cost:**
   - Where you collect sales tax yourself (craft fairs, cash, your own site), the print cost now shows it and your **profit after sales tax**.
