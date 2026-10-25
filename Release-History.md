@@ -4,6 +4,28 @@ Releases from 0.1.53 on are published at [FabKeep-releases](https://github.com/h
 
 ---
 
+## October 25 — tools for selling
+
+### 0.1.78
+- **License warning when you sell:** a model marked personal use only is flagged when it goes into an order, a price list or a listing.
+  - Orders and listings show a warning; price lists add **Leave them out**, which takes them all off.
+  - It doesn't stop you: if you bought a commercial license, set **Commercial use allowed** under Designer & license and the warning goes away.
+- **Invoices and receipts:** open an order (or right-click it) and choose **Invoice / receipt…** for a PDF to give the customer.
+  - An invoice says when payment is due; a receipt is marked paid, with how it was paid.
+  - It shows your shop name and address, the items with small pictures, shipping, and sales tax as you charge it.
+  - For Etsy and other shops that collect sales tax, it says so.
+- **Your own photo as a model's picture:** click the ★ on a photo in the Made log, or **Add your photo…**.
+  - Your photo then shows on the tile, in lists, on price lists and on invoices instead of the render.
+  - **Use the preview** switches back. Photos are included in backups.
+- **Write a listing:** right-click a model and choose **Write a listing…**.
+  - You get a title (up to 140 characters), a description with the size in mm and inches, and 13 Etsy-sized tags.
+  - The price to ask on each of your shops is shown too.
+  - When the license allows selling with credit, the description adds "Design by …".
+  - Copy each part, or **Copy all**. With AI set up, **Polish with AI** rewrites it from the same facts.
+- **Year report** (Orders page): the year month by month, by shop and best sellers.
+  - It covers sales, shipping, fees, costs, the sales tax you owe and profit, plus the income tax to set aside if you set a rate.
+  - Save it as a PDF, or as a spreadsheet for your accountant.
+
 ## October 17 — the workshop
 
 ### 0.1.77

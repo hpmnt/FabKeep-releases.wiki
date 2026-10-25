@@ -51,6 +51,9 @@ Under each print's cost, **What to charge** shows a line for every place you sel
 - **Orders**: log what you actually sold (right-click the files → **Add to a new order…**). FabKeep takes off the channel's fees and your costs, shows your profit, and adds up the sales tax you owe for each period, ready for your sales-tax return. See [Workshop › Orders](Workshop#orders).
 - **Price list**: right-click models → **Make a price list…** for a printable PDF with the price to charge at a craft fair or in your shop. See [Workshop › Price list](Workshop#price-list).
 - **Real filament prices**: filament you keep under **Materials** is priced from what you paid. See [Workshop › Materials](Workshop#materials).
+- **Invoices and receipts**: a PDF for the customer from any order. See [Workshop › Invoices and receipts](Workshop#invoices-and-receipts).
+- **Year report**: the year's sales, fees, costs, sales tax owed and profit, month by month, as a PDF or spreadsheet. See [Workshop › Year report](Workshop#year-report).
+- **Listings**: a title, description and tags for Etsy or your shop, with the price to ask. See [Workshop › Write a listing](Workshop#write-a-listing).
 
 ## Sales tax for your location
 

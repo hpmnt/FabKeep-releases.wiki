@@ -1,4 +1,4 @@
-# Workshop: orders, materials and the overview
+# Workshop: orders, materials, selling and the overview
 
 The **Workshop** section in FabKeep's sidebar is for the business side of making: what you sold, what's on the shelf, and how the workshop is doing. Everything here stays on your PC and is included in your backups.
 
@@ -32,6 +32,9 @@ Log each sale: an Etsy order, a table of keychains at a craft fair, a gift a fri
   - The cards add up the orders shown: sales, fees, costs, profit, and the **sales tax you owe**, which is the total to report when you file.
   - Change an order's status right in the list: To make → Made → Shipped → Done, or Cancelled. Cancelled orders don't count.
   - **Export** saves the orders shown as a spreadsheet (CSV) for Excel or Google Sheets.
+  - **Year report** adds up a whole year. See [Year report](#year-report).
+- **Invoice / receipt…** in an order, or a right-click on it in the list, makes a PDF for the customer. See [Invoices and receipts](#invoices-and-receipts).
+- An item whose license is personal use only is marked, with a warning above the totals. See [Selling and licenses](#selling-and-licenses).
 
 ![The Orders page](images/orders-page.png)
 
@@ -77,4 +80,55 @@ Make a printable sheet of what you sell, for a craft-fair table, a market stall 
 4. **Lay it out:** 2, 3 or 4 per row, Letter or A4, with or without pictures and sizes (mm and inches).
 5. **Save PDF…**, and FabKeep opens it so you can print it.
 
-Your title, shop line and choices are remembered for next time.
+Each model's picture is [your own photo](#your-own-photo-as-the-picture) when it has one, otherwise its preview. Models whose license is personal use only are marked, and **Leave them out** takes them all off. Your title, shop line and choices are remembered for next time.
+
+## Invoices and receipts
+
+For a custom order, a commission or a craft-fair sale, give the customer a proper invoice or receipt:
+
+1. Open the order and click **Invoice / receipt…**, or right-click the order in the list.
+2. Pick **Invoice (to be paid)** with when payment is due, or **Receipt (paid)** with how it was paid (cash, card, Venmo …). Orders that are shipped or done start as a receipt.
+3. Add your shop or name, and under it your address, e-mail or website. The customer comes from the order.
+4. Add a line at the bottom: a thank-you note, your return policy, how to pay you.
+5. **Save PDF…**, and FabKeep opens it, ready to print, e-mail or text.
+
+The PDF lists each item with its quantity, price, amount and a small picture, then the shipping and the **sales tax** as you charge it: added on top, included in your prices (shown as a note), or left off when it comes out of your price. For shops that collect sales tax themselves, like Etsy, it says so. Your details are remembered for next time.
+
+![Making a receipt for a craft-fair order](images/invoice-dialog.png)
+
+## Year report
+
+At tax time, **Year report** on the Orders page adds up a whole year:
+- **By month:** orders, items, sales, shipping charged, fees, cost to make, the **sales tax you owe** and profit, with totals.
+- **By shop:** the same for each place you sell. Shops that collect sales tax themselves show none owed.
+- **Best sellers:** what sold most.
+- **Income tax:** if you set an income-tax rate in Settings › Costs & selling, how much of the profit to set aside.
+
+Save it as a **PDF** to print or keep, or a **spreadsheet (CSV)** for Excel or your accountant. Cancelled orders don't count.
+
+![The year report](images/year-report.png)
+
+## Write a listing
+
+Right-click a model and choose **Write a listing…** for a first draft of a shop listing:
+- **Title:** up to 140 characters, with a counter.
+- **Description:** what it is, its size in mm and inches, the material, made to order. When the license allows selling with credit, it adds "Design by …".
+- **Tags:** up to 13, each up to 20 letters, which are Etsy's limits.
+- **Price to ask** on each of your shops, from the print cost plus your profit, after fees.
+
+Edit anything, then copy each part or **Copy all**. If [AI features](Optional-AI-Features) are set up, **Polish with AI** rewrites the draft from the same facts. It is told never to invent features, sizes or materials, but read it over before you post it.
+
+![A first draft of a listing](images/listing-dialog.png)
+
+## Your own photo as the picture
+
+A photo of the real thing sells better than a render:
+- **To use a photo:** click the small ★ on a photo in a file's **Made** log, or **Add your photo…** to pick any picture.
+- **Where it shows:** on the file's tile and in lists, on price lists and on invoices. The 3D preview in the details panel stays the same.
+- **To switch back:** **Use the preview**.
+
+Photos are included in your backups.
+
+## Selling and licenses
+
+When a model marked **Personal use only** goes into an order, a price list or a listing, FabKeep marks it and shows a warning. It doesn't stop you, because you may have bought a commercial license or have the designer's permission. In that case, open **Designer & license › Edit** and set **Commercial use allowed**, and the warning goes away. To see everything you may not sell, use **Filters › License › personal use only**.
