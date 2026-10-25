@@ -35,6 +35,10 @@ It keeps each file's designer and license, and shows whether commercial use is a
 **How do I move FabKeep to a new PC?**
 Use **Settings › Backup** on the old PC and import the file on the new one. If your folders are in different places there, FabKeep asks where they are now.
 
+### Does FabKeep check downloaded zips for viruses?
+
+Yes, before unpacking. With Microsoft Defender, FabKeep has it scan the zip and everything inside; if it finds a threat, the zip isn't unpacked. With another antivirus, such as Sophos, Norton or Bitdefender, that antivirus checks each file as it's unpacked, and FabKeep lists any it blocks. If no antivirus is running, FabKeep warns you and asks first. Programs and scripts in a zip are left out. See [Zip safety](Supported-Files-and-Programs#zip-safety).
+
 ## Troubleshooting
 
 **A file I just saved doesn't show up**

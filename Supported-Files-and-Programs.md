@@ -9,7 +9,7 @@
 | **Laser** | LightBurn (`.lbrn2`, `.lbrn`), Ruida jobs (`.rld`, listed) | The project's stored preview; layers with mode, power, speed and passes |
 | **Cricut & vector** | SVG, DXF, Illustrator (`.ai`), EPS, AutoCAD (`.dwg`, listed) | The drawing, with its size (and whether it fits your Cricut or laser) |
 | **CAD & 3D models** | Fusion 360 (`.f3d`, `.f3z`), FreeCAD (`.FCStd`), SketchUp (`.skp`), Blender (`.blend`), STEP / IGES, OBJ, FBX, glTF / GLB, PLY | Stored previews; STEP, IGES, OBJ, FBX, glTF and PLY in the 3D viewer |
-| **Zip downloads** | `.zip` from MakerWorld, Printables, Thingiverse, Etsy … | A preview, the model inside in 3D, the list of files inside, and **Extract here** (unpacks into a new folder next to the zip, never overwriting anything) |
+| **Zip downloads** | `.zip` from MakerWorld, Printables, Thingiverse, Etsy … | A preview, every model inside in 3D (click one in the file list), the list of files inside, and **Extract here** (checked for viruses first, then unpacked into a new folder next to the zip, never overwriting anything) |
 | **Images & PDF** | PNG, JPG, BMP, WebP, GIF, PDF | The picture or first page — collected only in folders where you tick *Images & PDF* |
 
 Which kinds each folder collects is set in the folder's options.
@@ -35,6 +35,19 @@ Design Space can't open a file handed to it by another program; everything goes 
 When you open an STL, 3MF, OBJ or PLY model, FabKeep checks its mesh: a closed, watertight surface is ready to slice. Holes (open edges), broken (non-manifold) edges and flipped faces are reported under **Details**, with tips on fixing them in your slicer.
 - **Not flagged:** surfaces that only touch along an edge, and empty triangles, are mentioned but not counted as problems, because slicers handle them.
 - **Checking everything:** **Filters › Only models with mesh problems** checks the rest of your library in the background.
+
+## Zip safety
+
+Before a zip is unpacked, FabKeep has it checked for viruses with whatever protection the PC has:
+- **Microsoft Defender** (Windows' own antivirus): FabKeep asks it to scan the zip, including everything inside, before a single file is written. If it finds a threat, the zip is **not unpacked** and you see what was found.
+- **Another antivirus** (Sophos, Norton, Bitdefender, McAfee …): Windows lets only that one scan, and it checks every file as it's unpacked. Any file it blocks is listed under the zip.
+- **No antivirus running:** FabKeep says so and asks before unpacking.
+
+Two more safeguards:
+- **Programs left out:** programs and scripts (`.exe`, `.bat`, `.js`, `.ps1`, shortcuts …) aren't unpacked, because model downloads don't need them.
+- **The internet mark stays:** unpacked files keep Windows' "downloaded from the internet" mark, as when you unpack in Explorer.
+
+Both can be changed in **Settings › Library › Zip downloads**. The Downloads inbox follows the same rules: a zip with a threat, or one nothing could check, stays zipped.
 
 ## Size check (wrong units)
 

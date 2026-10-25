@@ -6,6 +6,18 @@ Releases from 0.1.53 on are published at [FabKeep-releases](https://github.com/h
 
 ## October 25 — tools for selling
 
+### 0.1.80
+- **See every model inside a zip:** click any STL, 3MF, OBJ or PLY in a zip's file list to see it in the 3D preview without unpacking, e.g. a spider's body and then each leg. The one shown is highlighted.
+- **Zips are checked for viruses before unpacking:**
+  - With **Microsoft Defender**, FabKeep has it scan the zip and everything inside first. If it finds a threat, the zip isn't unpacked and you see what was found.
+  - With **another antivirus** (Sophos, Norton, Bitdefender …), that antivirus checks each file as it's unpacked, and any file it blocks is listed.
+  - With **no antivirus running**, FabKeep warns you and asks first.
+  - The Downloads inbox follows the same rules: a zip with a threat, or one nothing could check, stays zipped.
+- **Safer unpacking:**
+  - Programs and scripts (.exe, .bat, .js, .ps1, shortcuts …) are left out, since model downloads don't need them.
+  - Unpacked files keep Windows' "downloaded from the internet" mark, as when you unpack in Explorer.
+  - Both are in Settings › Library › Zip downloads.
+
 ### 0.1.79
 - **Batch planner:** "I need 20 of these and 6 of those".
   - It works out the plates, the print time and the filament.
