@@ -6,6 +6,32 @@ Releases from 0.1.53 on are published at [FabKeep-releases](https://github.com/h
 
 ## October 25 — tools for selling
 
+### 0.1.79
+- **Batch planner:** "I need 20 of these and 6 of those".
+  - It works out the plates, the print time and the filament.
+  - Plates are shared over your printers, and you get a ready-by date at your printing hours per day.
+  - Open it with **Plan** on the Orders page (everything on open orders), **Plan the rest…** in a project, or right-click → **Plan a batch…**.
+  - **Put on To make**, or save the plan as a PDF.
+- **Projects (Workshop › Projects):** keep the parts of one build together, even across folders: a Voron, a cosplay helmet, a kit you sell.
+  - Set how many of each part you need and the colour, then tick them off with − / + as they're printed.
+  - Right-click files → **Add to a project…**.
+- **Size check for wrong units:** an STL drawn in inches comes into the slicer 25.4× too small.
+  - FabKeep flags models that look drawn in inches or metres.
+  - **Fix…** saves a scaled copy next to the original, after showing the new size and which printers it fits.
+  - A new filter finds them all.
+- **Versions and remixes:** link a remix to its original, or keep v1, v2 and v3 of a design together, in the details panel.
+  - FabKeep offers to link files in a folder whose names differ only by a version mark.
+  - A remix takes over the original's designer and license, so listings and shared zips credit the right person.
+- **Share as a zip:** right-click files → **Share as a zip…** for one zip with a CREDITS.txt listing each designer, license and link, plus a note of your own.
+  - Bought and personal-use models are flagged, with **Leave them out**.
+- **Settings library for lasers, CNC routers and cutters:** keep the settings that worked for each material.
+  - Laser: power, speed, passes and line interval. CNC: bit, feeds, depth and RPM. Cutter: blade and pressure.
+  - They show in the details panel for a job in that material, and in **I made this…** as you type the material.
+- **Spoolman:** if you run Spoolman, set its address in Settings › Costs & selling.
+  - Its spools appear under Materials.
+  - Filament you log with **I made this** is taken off in Spoolman too.
+- Backups now include projects, machine settings, version links and your own photos.
+
 ### 0.1.78
 - **License warning when you sell:** a model marked personal use only is flagged when it goes into an order, a price list or a listing.
   - Orders and listings show a warning; price lists add **Leave them out**, which takes them all off.

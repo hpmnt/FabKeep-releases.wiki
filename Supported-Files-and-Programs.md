@@ -36,6 +36,26 @@ When you open an STL, 3MF, OBJ or PLY model, FabKeep checks its mesh: a closed, 
 - **Not flagged:** surfaces that only touch along an edge, and empty triangles, are mentioned but not counted as problems, because slicers handle them.
 - **Checking everything:** **Filters › Only models with mesh problems** checks the rest of your library in the background.
 
+## Size check (wrong units)
+
+STL and OBJ files have no units, so slicers read the numbers as millimetres. A bracket drawn 2 inches long comes in 2 mm long, 25.4 times too small.
+- **Flagged:** FabKeep flags models that are only a few millimetres big (when the others in their folder are too) or bigger than any printer, under **Details › Size check**.
+- **Fixing it:** **Fix…** lets you pick ×25.4 (inches), ×10 (cm), ×1000 (metres) or your own scale. It shows the new size, then saves a scaled copy next to the original, e.g. `Bracket (×25.4).stl`. The original stays as it is.
+- **3MF and other files:** scale them in your slicer. FabKeep tells you the percentage.
+- **Finding them all:** **Filters › Only models whose size looks wrong**.
+
+## Versions and remixes
+
+Under **Versions & remixes** in the details panel:
+- **Linking:** link a file as **a newer version of** or **a remix of** another file. FabKeep also offers to link files in a folder whose names differ only by a version mark (*Dragon v1*, *Dragon v2*).
+- **Credit:** a remix with no designer or license of its own takes the original's, so listings ("Remix of … by …"), price lists and shared zips credit the right person.
+
+## Share as a zip
+
+Select files, right-click them and choose **Share as a zip…**:
+- **CREDITS.txt:** the zip includes each model's designer, license and link, plus a note of your own.
+- **Licenses:** bought models and licenses that don't allow passing the files on (e.g. MakerWorld's Standard Digital File License) are flagged, with **Leave them out**.
+
 ## Machines
 
 Under **Printers & machines** you can add:
@@ -45,4 +65,4 @@ Under **Printers & machines** you can add:
 - **Lasers** — CO2 laser bed sizes
 - **Cutting machines** — Cricut Maker 3, Maker, Explore 3, Explore Air 2, Venture, Joy Xtra and Joy, with the cut area of their mats
 
-Presets are typical values — check them against your machine.
+Presets are typical values — check them against your machine. Lasers, CNC routers and cutters also keep a [settings library](Workshop#settings-library-laser-cnc-cricut) of what worked for each material.

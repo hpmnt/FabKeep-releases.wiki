@@ -1,4 +1,4 @@
-# Workshop: orders, materials, selling and the overview
+# Workshop: orders, materials, projects, selling and the overview
 
 The **Workshop** section in FabKeep's sidebar is for the business side of making: what you sold, what's on the shelf, and how the workshop is doing. Everything here stays on your PC and is included in your backups.
 
@@ -59,6 +59,47 @@ Keep track of filament spools, resin, sheets of plywood or acrylic, and rolls of
 - **Export** saves the list as a spreadsheet, e.g. as a shopping list.
 
 ![The Materials page](images/materials-page.png)
+
+### Spoolman
+
+If you run **Spoolman**, the free filament tracker many Klipper and Bambu users keep on a Raspberry Pi or NAS, FabKeep can use it instead of typing your spools twice:
+1. In **Settings › Costs & selling › Spoolman**, type its address (e.g. `http://192.168.1.20:7912`), click **Test**, then **Save**.
+2. Your spools in use appear under Materials with vendor, material, colour, price and what's left. FabKeep reads them again when you open Materials.
+3. When you log **I made this…** with one of these spools, the filament used is taken off in Spoolman too. Removing the entry puts it back.
+
+Change your spools in Spoolman itself, and FabKeep follows. FabKeep only talks to the address you typed.
+
+## Projects
+
+Some builds are made of many parts, often spread over several folders: a Voron printer, a cosplay helmet, a board-game insert, a kit you sell. A **project** keeps them together and shows how far you've got (**Workshop › Projects**).
+- **Start one:** select the parts, right-click them → **Add to a project…** → **New project…**. Add more later the same way, choosing the project from the list.
+- **For each part:** set how many you **Need** and the colour, and use **−** / **+** as they come off the printer. Finished parts turn green, and the card shows e.g. *21 of 30 printed*.
+- **Plan the rest…** opens the batch planner with what's still to print.
+
+![The Projects page](images/projects-page.png)
+
+## Batch planner
+
+"I need 20 of these and 6 of those — how many plates, how long, and when are they done?"
+- **Open it:** **Plan** on the Orders page covers everything on open orders. You can also use **Plan the rest…** in a project, or right-click files → **Plan a batch…**.
+- **Each item:** set how many to make and how many fit per plate. The times come from the slicer's estimate in sliced files, or from the saved print cost.
+- **Printers:** plates go to whichever printer is free first, and only to printers the model fits on. Untick a machine to leave it out.
+- **Ready date:** from your printing hours per day, FabKeep shows the ready-by date and the filament needed, compared with what's on hand in Materials.
+- **Put on To make**, or **Save PDF…** to print the plan.
+
+![The batch planner](images/plan-dialog.png)
+
+## Settings library (laser, CNC, Cricut)
+
+Keep the settings that worked for each material with the machine, instead of on sticky notes: the power and speed that cut 3 mm birch cleanly, the feed and depth for a ¼" bit in walnut, the Cricut setting for glitter cardstock.
+- **Where:** on **Printers & machines**, click **Settings** on a laser, CNC or cutter card.
+- **What a setting holds:** the material and thickness, and the operation (cut, engrave, score, pocket, V-carve …). Then the machine's own values:
+  - **Laser:** power %, speed, passes and line interval.
+  - **CNC:** bit, feed, plunge, depth per pass, spindle speed and stepover.
+  - **Cutter:** blade and material setting.
+- **Where they show up:** in the details panel of a laser, CNC or vector file, for the material it was made in. In **I made this…**, typing the material brings up the matching settings, and you can save new ones in one click.
+
+![A laser's settings library](images/settings-library.png)
 
 ## What worked
 
