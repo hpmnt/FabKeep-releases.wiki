@@ -129,7 +129,7 @@ For a custom order, a commission or a craft-fair sale, give the customer a prope
 
 1. Open the order and click **Invoice / receipt…**, or right-click the order in the list.
 2. Pick **Invoice (to be paid)** with when payment is due, or **Receipt (paid)** with how it was paid (cash, card, Venmo …). Orders that are shipped or done start as a receipt.
-3. Add your shop or name, and under it your address, e-mail or website. The customer comes from the order.
+3. Your shop name, address and logo come from [Your workshop](Costs-and-Selling#your-workshop-name-and-logo) — change them here for one invoice if you like. The customer comes from the order.
 4. Add a line at the bottom: a thank-you note, your return policy, how to pay you.
 5. **Save PDF…**, and FabKeep opens it, ready to print, e-mail or text.
 

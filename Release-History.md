@@ -6,6 +6,16 @@ Releases from 0.1.53 on are published at [FabKeep-releases](https://github.com/h
 
 ## October 25 — tools for selling
 
+### 0.1.81
+- **Your workshop: name, contact lines and logo.** Set them once in Settings › Costs & selling › Your workshop; the setup asks for the name too.
+  - The name replaces "Workshop" in the sidebar.
+  - **Invoices and receipts** get your name, contact lines and logo at the top.
+  - **Price lists** show the logo next to the title, with your name and contact line under it.
+  - The **year report** and **production plans** are titled with your name ("Prairie Print Shop — Year report 2026") and carry the logo.
+  - **Listings** say "Made to order at …", and **shared zips** say who shared them.
+  - You can still change the name or address on a single invoice or price list, or leave the logo off.
+  - The name, contact lines and logo are included in backups.
+
 ### 0.1.80
 - **See every model inside a zip:** click any STL, 3MF, OBJ or PLY in a zip's file list to see it in the 3D preview without unpacking, e.g. a spider's body and then each leg. The one shown is highlighted.
 - **Zips are checked for viruses before unpacking:**

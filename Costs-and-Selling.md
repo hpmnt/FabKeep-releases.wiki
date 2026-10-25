@@ -2,6 +2,15 @@
 
 FabKeep works out what each print costs you and — if you sell what you make — what to charge on each place you sell, after that shop's fees and with sales tax handled. Set it up once (the setup walkthrough has a **Costs & selling** step, or **Settings › Costs & selling**); every print in your library then uses it.
 
+## Your workshop: name and logo
+
+Give your workshop or shop its name once, in **Settings › Costs & selling › Your workshop** (the setup asks for it too):
+- **Name**, e.g. *Prairie Print Shop*, or your own name. It also replaces "Workshop" in the sidebar.
+- **Contact lines** (optional): address, e-mail, website, your Etsy shop.
+- **Logo** (optional): a PNG with a transparent background looks best.
+
+They're filled in on invoices and receipts, price lists, the year report and production plans ("Prairie Print Shop — Year report 2026"), listings ("Made to order at …") and the credits of shared zips. You can still change them on a single invoice or price list. They're included in backups.
+
 ## What a print costs
 
 Select a 3D-print file and click **Calculate** under **Print cost** in the details panel (or right-click → **Print cost…**):
