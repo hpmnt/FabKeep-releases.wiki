@@ -123,6 +123,25 @@ Make a printable sheet of what you sell, for a craft-fair table, a market stall 
 
 Each model's picture is [your own photo](#your-own-photo-as-the-picture) when it has one, otherwise its preview. Models whose license is personal use only are marked, and **Leave them out** takes them all off. Your title, shop line and choices are remembered for next time.
 
+## Import from Etsy
+
+Bring in your Etsy sales, this year's and older ones, so Orders, the overview, best sellers and the year report include them. You don't need an Etsy password or connection: Etsy lets every seller download their orders as spreadsheets, and FabKeep reads those.
+
+1. On Etsy, open **Shop Manager › Settings › Options › Download Data**.
+2. Under **Orders**, choose a year (and a month, or all of them) and download it. Then download **Order Items** for the same period. Repeat for each year you want.
+3. In FabKeep, open **Workshop › Orders**, click **Import from Etsy…** and select the files. Both kinds and several years at once is fine.
+4. FabKeep shows how many orders it found and how many are new, and lists **your listings** with the library file it thinks each one is, matched by name or by SKU. Check them, pick another file, or choose "not a file in my library".
+5. Click **Import**.
+
+![Importing Etsy orders](images/etsy-import.png)
+
+What comes in:
+- **The orders:** each keeps its Etsy order number, date, buyer's name, items, prices, coupons (as a discount line), variations such as colour (in the note) and the shipping paid.
+- **Status:** shipped orders come in as *Shipped*, unshipped ones as *To make*.
+- **Costs:** a listing linked to a file gets that file's print cost, so profit and best sellers are right.
+- **Importing again:** orders already in FabKeep are skipped, and your listing matches are remembered.
+- **Fees and tax:** fees are FabKeep's estimates from Etsy's published fees. Sales tax is shown as collected by Etsy. Buyers' addresses aren't imported.
+
 ## Invoices and receipts
 
 For a custom order, a commission or a craft-fair sale, give the customer a proper invoice or receipt:

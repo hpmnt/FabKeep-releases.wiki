@@ -6,6 +6,13 @@ Releases from 0.1.53 on are published at [FabKeep-releases](https://github.com/h
 
 ## October 25 — tools for selling
 
+### 0.1.82
+- **Import from Etsy** (Orders page): bring in your Etsy orders, this year's and older ones, from the spreadsheets Etsy lets every seller download (Shop Manager › Settings › Options › Download Data › Orders and Order Items). No Etsy login or connection is needed.
+  - Each order keeps its Etsy order number, date, buyer, items, prices, coupons, variations and shipping. Shipped and unshipped orders get the right status.
+  - **Your listings are matched to your library files** by name or SKU, and you check the matches before importing. Linked listings get the file's print cost, so the profit and best sellers are right.
+  - Import again whenever you like: orders already in FabKeep are skipped, and your matches are remembered.
+  - Imported orders appear in Orders, the overview, best sellers and the year report.
+
 ### 0.1.81
 - **Your workshop: name, contact lines and logo.** Set them once in Settings › Costs & selling › Your workshop; the setup asks for the name too.
   - The name replaces "Workshop" in the sidebar.
