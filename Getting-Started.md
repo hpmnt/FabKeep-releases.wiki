@@ -28,7 +28,7 @@ The first time you start FabKeep, a short setup walks you through the basics. Ev
 - **Costs and selling.** **Print cost** in the details panel works out what a print costs and what to charge where you sell. See [Costs and Selling](Costs-and-Selling).
 - **Workshop.** **Orders**, **Materials** and the **Overview** in the sidebar track what you sell, what's on the shelf and what needs doing. See [Workshop](Workshop).
 - **Duplicates.** **Duplicates** in the sidebar finds files you have more than once (FabKeep only shows them — it never deletes anything).
-- **Machines.** Under **Printers & machines**, keep your machines with their build volumes or work areas, filaments and maintenance tasks — FabKeep reminds you when maintenance is due. **Log maintenance** on a machine's card ticks a task off or logs any other work, without opening the machine. **Print checklist…** (in the Maintenance due box, or a machine's Log maintenance window) makes a PDF checklist to take out to the shop, with tick boxes and room to write.
+- **Machines.** Under **Printers & machines**, keep your machines with their build volumes or work areas, filaments and maintenance tasks — FabKeep reminds you when maintenance is due. **Log maintenance** on a machine's card ticks a task off or logs any other work, without opening the machine. **Print checklist…** (in the Maintenance due box, or a machine's Log maintenance window) prints a checklist to take out to the shop, with tick boxes and room to write (or saves it as a PDF).
 
 ## Settings
 

@@ -6,6 +6,9 @@ Releases from 0.1.53 on are published at [FabKeep-releases](https://github.com/h
 
 ## November 11 — maintenance on paper
 
+### 0.1.84
+- **The maintenance checklist prints directly:** **Print…** opens Windows' print dialog, where you pick your printer, copies and so on. **Save PDF…** is still there if you want a copy to keep or open on your phone.
+
 ### 0.1.83
 - **Print a maintenance checklist** to take out to the shop: click **Print checklist…** in the Maintenance due box on Printers & machines, or in a machine's Log maintenance window.
   - Pick the machines (the ones with something due are picked to start with) and whether to print the tasks that are due and overdue, or all recurring tasks.
