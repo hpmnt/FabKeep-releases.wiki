@@ -4,6 +4,16 @@ Releases from 0.1.53 on are published at [FabKeep-releases](https://github.com/h
 
 ---
 
+## November 15 — deleting files
+
+### 0.1.85
+- **Delete files from your library:** select them and press **Delete**, or right-click → **Delete…**, or click the bin in the details panel or next to a copy on the Duplicates page.
+  - Before anything goes, FabKeep shows which files go and what it knows about them: a Made-it history, orders, projects.
+  - The files go to the **Windows Recycle Bin**, never deleted for good.
+  - **Restore a file from the Recycle Bin within 60 days** and FabKeep lists it again with its categories, tags, notes, history, print cost and photos.
+  - Orders keep their items as they were, and projects show a deleted part as missing.
+  - Only files inside your library folders can be deleted. A file on a drive without a Recycle Bin is left alone, with a message.
+
 ## November 11 — maintenance on paper
 
 ### 0.1.84

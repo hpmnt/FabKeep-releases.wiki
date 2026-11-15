@@ -20,6 +20,7 @@ The first time you start FabKeep, a short setup walks you through the basics. Ev
 - **Preview.** Select a file to see it in the details panel on the right — in 3D on your printer's build plate, or as a flat drawing. **Double-click the preview** for a large view.
 - **Open.** **Double-click** a file (or press **Enter**) to open it in its program. The arrow next to **Open** — or a right-click — offers the other programs that can open it. Or **drag** files from FabKeep straight onto your slicer's window to add them to the project that's open there.
 - **Organise.** Give files categories (drag them onto a category in the sidebar, or use the details panel), tags, notes and a favourite star. Mark which printer or machine a file is made on.
+- **Deleting files.** Select files and press **Delete** (or right-click › **Delete…**). They go to the Windows Recycle Bin; restore one within 60 days and FabKeep brings back its categories, tags, notes and history.
 - **Zip downloads.** Downloaded zips show what's inside, and you can click any model in them to see it in 3D. **Extract here** has the zip checked for viruses, then unpacks it into a new folder next to it, never overwriting anything.
 - **To make and Made.** Put files you plan to make on the **To make** list (drag them onto it in the sidebar), and log what you made with **I made this…** — date, machine, material, a note and a photo.
 - **Filters and saved views.** The **Filters** button narrows any view down: fits a machine, size, when added, made or not, license, mesh problems, uncategorized. **Save view** keeps a search or a set of filters in the sidebar.
@@ -53,6 +54,7 @@ FabKeep reopens the tab you used last, and **F1** opens the help for that tab.
 | **Ctrl + F** | Jump to the search box |
 | **Enter** / double-click | Open the selected file(s) in their program |
 | **Ctrl + A** | Select all files in the view |
+| **Delete** | Delete the selected files (to the Recycle Bin, after asking) |
 | **Ctrl + click**, **Shift + click** | Add to the selection, select a range |
 | Arrow keys (+ **Shift**) | Move (or extend) the selection |
 | **Esc** | Clear the selection, or close a dialog |
