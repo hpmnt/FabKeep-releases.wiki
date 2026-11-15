@@ -6,6 +6,10 @@ Releases from 0.1.53 on are published at [FabKeep-releases](https://github.com/h
 
 ## November 15 — deleting files
 
+### 0.1.86
+- **Fixed: an updated model didn't seem to arrive.** Deleting a file in FabKeep and then adding a new file with the exact same name (an updated version of a model) gave the new file the old one's data — its old "added" date, so it sorted to the bottom of "newest first", and the old file's preview picture. Now a different file under the same name is a new file: at the top, with its own preview. Only the very same file restored from the Recycle Bin gets its old categories, tags and history back.
+- **Clean up missing files:** Settings → Library → **Clean up missing files…** takes files you deleted or moved in Explorer off your library in one go. Nothing on the disk is touched, files on a drive that isn't plugged in are left alone, and a file that turns up again within 60 days gets its data back.
+
 ### 0.1.85
 - **Delete files from your library:** select them and press **Delete**, or right-click → **Delete…**, or click the bin in the details panel or next to a copy on the Duplicates page.
   - Before anything goes, FabKeep shows which files go and what it knows about them: a Made-it history, orders, projects.
