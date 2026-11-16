@@ -2,7 +2,7 @@
 
 Several PCs in a shop or office can use **one** FabKeep library: the same files, categories, machines, projects, materials and orders everywhere, and a change made on one PC shows up on the others within a moment. Everyone signs in with their own name, and the owner decides what each person may do.
 
-> New in 0.1.88 (open beta). For now the library is shared while FabKeep is open on the host PC; sharing in the background — even while the host sits at the Windows sign-in screen — comes in a following update.
+> New in 0.1.88 (open beta); sharing in the background since 0.1.89. The installer asks how you'll use FabKeep on the PC (just this PC / share its library / use another PC's library) and FabKeep's first start takes it from there.
 
 ## On the PC that has the library (the host)
 
@@ -12,6 +12,16 @@ Several PCs in a shop or office can use **one** FabKeep library: the same files,
 4. **Add a person…** for everyone who will use it, and tell them their user name and password.
 
 The tab shows a **security code**. The other PCs see the same code when they connect — if it is different, don't connect.
+
+## Keep sharing when FabKeep is closed
+
+Settings → Sharing → **Keep sharing when FabKeep is closed**: type the owner's user name and password and click **Share in the background…** (Windows asks for administrator permission once). The **FabKeep Server** service then keeps the library shared all the time — after a restart, and while the host sits at the Windows sign-in screen.
+
+- FabKeep must be installed **for anyone who uses this computer** (a service has to run from Program Files).
+- The library moves to `C:ProgramDataFabKeepServer` (readable only by the service and administrators). The service runs as its own limited Windows account and may change only that folder and your library folders; the firewall lets FabKeep in on private networks only.
+- FabKeep on the host then shows "Connected to this PC's FabKeep Server". PCs already connected keep working.
+- Deleted files go to a `.FabKeep trash` folder inside their library folder for 60 days.
+- Backups, the Downloads inbox and 3D design aren't available while it's on yet. **Stop sharing in the background** brings the library back into the app.
 
 ## On the other PCs
 

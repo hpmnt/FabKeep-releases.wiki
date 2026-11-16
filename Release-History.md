@@ -6,6 +6,16 @@ Releases from 0.1.53 on are published at [FabKeep-releases](https://github.com/h
 
 ## November 15 — one library for the whole shop
 
+### 0.1.89
+- **Keep sharing when FabKeep is closed** (Settings → Sharing): the new **FabKeep Server** service keeps the library shared in the background — after a restart and while the host PC sits at the Windows sign-in screen.
+  - Turn it on with the owner's password; Windows asks for administrator permission once. FabKeep needs to be installed for anyone who uses the PC (it tells you if it isn't).
+  - Built to be safe: the service runs as its own limited Windows account (not as SYSTEM), only from Program Files, may change only its own data and your library folders, keeps its data where only it and administrators can read it, and the firewall lets FabKeep in on private networks only.
+  - FabKeep on the host then uses the library through the service like every other PC; PCs already connected keep working. If the service ever stops unexpectedly it starts again by itself.
+  - Files deleted while it's on go to a ".FabKeep trash" folder in their library folder for 60 days (a service has no Recycle Bin).
+  - **Stop sharing in the background** brings the library back into the app.
+- **The installer asks how you'll use FabKeep on the PC**: just this PC, sharing its library, or using a library shared from another PC — FabKeep's first start then walks through the sharing set-up or connecting.
+- Updates stop the service before replacing FabKeep's files and start it again afterwards; uninstalling FabKeep removes the service (its library stays).
+
 ### 0.1.88
 - **Share your library with the other PCs on your network** (Settings → **Sharing**): the same files, categories, machines, projects, materials and orders on every PC, and changes show up everywhere within a moment.
   - **Everyone signs in with their own name.** The owner adds people and chooses what each may do: **Viewer**, **Editor**, **Manager** or **Owner**, plus a separate tick for seeing costs, prices, orders and sales.
