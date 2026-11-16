@@ -4,6 +4,16 @@ Releases from 0.1.53 on are published at [FabKeep-releases](https://github.com/h
 
 ---
 
+## November 15 — one library for the whole shop
+
+### 0.1.88
+- **Share your library with the other PCs on your network** (Settings → **Sharing**): the same files, categories, machines, projects, materials and orders on every PC, and changes show up everywhere within a moment.
+  - **Everyone signs in with their own name.** The owner adds people and chooses what each may do: **Viewer**, **Editor**, **Manager** or **Owner**, plus a separate tick for seeing costs, prices, orders and sales.
+  - **Connecting:** Settings → Sharing → **Connect to another PC's library…**, type the host's name, check the security code, sign in. The PC's own library stays as it was; **Disconnect** switches back.
+  - **Safe on the network:** everything is encrypted, the host's certificate is checked every time (a PC pretending to be the host is refused), passwords are only stored scrambled, and repeated wrong passwords are paused.
+  - Each PC keeps its own window, theme, views and program locations. Previews are drawn by whichever PC shows a file first and kept on the host for everyone.
+  - For now the library is shared while FabKeep is open on the host PC. Coming next: sharing in the background, even at the Windows sign-in screen, and choosing this in the installer.
+
 ## November 15 — getting ready for shared libraries
 
 ### 0.1.87
