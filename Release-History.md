@@ -4,6 +4,11 @@ Releases from 0.1.53 on are published at [FabKeep-releases](https://github.com/h
 
 ---
 
+## November 15 — getting ready for shared libraries
+
+### 0.1.87
+- **Under the hood: FabKeep's library engine now runs on its own.** Everything that reads or changes your library (files, categories, orders, materials, AI sorting, backups, the Downloads inbox) was moved into a separate part of the app, apart from the window. Nothing looks or works differently — this is the groundwork for sharing one library between several PCs on your network, coming in the next updates.
+
 ## November 15 — deleting files
 
 ### 0.1.86
