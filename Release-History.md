@@ -6,6 +6,13 @@ Releases from 0.1.53 on are published at [FabKeep-releases](https://github.com/h
 
 ## November 15 — one library for the whole shop
 
+### 0.1.90
+- **A shared library shows each person what they may use**: viewers don't get edit and delete buttons, people without the money permission don't see Orders, prices or print costs, and Settings shows only the tabs they may change. The status bar shows who is signed in.
+- **Recently deleted files** (Settings → Sharing): while the library is shared in the background, deleted files can be put back — with their categories, tags, notes and history — or deleted for good, by managers and the owner from any PC.
+- **Backups of a shared library**: the owner can save a backup from any PC (the host makes it and sends it over), and automatic backups work while the library is shared in the background.
+- **The last copy when the host is away**: each PC keeps the last copy of the shared library and its previews. If the host can't be reached, **Look at the last copy (read only)** lets you browse and search it; FabKeep goes back to the live library by itself when the host answers.
+- In a shared library, deleting says where the files go (the host's trash) and how to get them back.
+
 ### 0.1.89
 - **Keep sharing when FabKeep is closed** (Settings → Sharing): the new **FabKeep Server** service keeps the library shared in the background — after a restart and while the host PC sits at the Windows sign-in screen.
   - Turn it on with the owner's password; Windows asks for administrator permission once. FabKeep needs to be installed for anyone who uses the PC (it tells you if it isn't).

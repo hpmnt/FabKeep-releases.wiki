@@ -20,8 +20,9 @@ Settings → Sharing → **Keep sharing when FabKeep is closed**: type the owner
 - FabKeep must be installed **for anyone who uses this computer** (a service has to run from Program Files).
 - The library moves to `C:ProgramDataFabKeepServer` (readable only by the service and administrators). The service runs as its own limited Windows account and may change only that folder and your library folders; the firewall lets FabKeep in on private networks only.
 - FabKeep on the host then shows "Connected to this PC's FabKeep Server". PCs already connected keep working.
-- Deleted files go to a `.FabKeep trash` folder inside their library folder for 60 days.
-- Backups, the Downloads inbox and 3D design aren't available while it's on yet. **Stop sharing in the background** brings the library back into the app.
+- Deleted files go to a `.FabKeep trash` folder inside their library folder for 60 days — **Settings → Sharing → Recently deleted files…** puts them back or deletes them for good.
+- The owner can save backups from any PC; automatic backups run on the host.
+- Importing a backup, the Downloads inbox and 3D design aren't available while it's on yet. **Stop sharing in the background** brings the library back into the app.
 
 ## On the other PCs
 
@@ -40,7 +41,13 @@ The PC's own library stays as it was; **Disconnect — use this PC's own library
 | **Manager** | + machines, deleting files, orders (with the money permission) |
 | **Owner** | Everything, including people, library folders and the library's settings |
 
+Each person only sees what they may use (a viewer gets no edit or delete buttons; Settings shows only their tabs).
+
 **May see costs, prices, orders and sales** is a separate tick: without it, print costs, prices, orders, the year report and selling settings aren't shown at all.
+
+## When the host is away
+
+Each PC keeps the last copy of the shared library it saw, with its previews. If the host can't be reached, **Look at the last copy (read only)** lets you browse and search it; FabKeep switches back to the live library by itself when the host answers.
 
 ## Good to know
 
